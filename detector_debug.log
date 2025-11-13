@@ -1,0 +1,64 @@
+[21:04:42] [OK] Modelo cargado. Clases: [np.str_('adios'), np.str_('agua'), np.str_('de nada'), np.str_('gracias'), np.str_('hola')]
+[21:04:43] Usando cámara: 0
+[21:04:54] [OK] Cámara 0 abierta correctamente
+[21:04:54] [OK] Iniciando captura de video...
+[21:04:54] [OK] update_ui_loop iniciado
+[21:04:54] [DEBUG] capture_video() thread ejecutándose
+[21:04:54] Escaneando cámaras (0-5)...
+[21:04:58] [DEBUG] Cámara configurada, entrando al loop principal
+[21:04:59]   [OK] Cámara 0 disponible
+[21:04:59] DEBUG: Primera captura - ret=True, frame shape=(720, 1280, 3)
+[21:04:59] [OK] Video comenzo a mostrarse
+[21:04:59]   [OK] Cámara 1 disponible
+[21:05:00]   [OK] Cámara 2 disponible
+[21:05:01]   [OK] Cámara 3 disponible
+[21:05:02] Cámaras encontradas: ['0', '1', '2', '3']
+[21:05:02] Cámara actual configurada a: 0
+[21:07:18] [OK] Modelo cargado. Clases: [np.str_('adios'), np.str_('agua'), np.str_('de nada'), np.str_('gracias'), np.str_('hola')]
+[21:07:19] Usando cámara: 0
+[21:07:35] [OK] Cámara 0 abierta correctamente
+[21:07:35] [OK] Iniciando captura de video...
+[21:07:35] [OK] update_ui_loop iniciado
+[21:07:35] [DEBUG] capture_video() thread ejecutándose
+[21:07:35] Escaneando cámaras (0-5)...
+[21:07:40] [DEBUG] Cámara configurada, entrando al loop principal
+[21:07:40]   [OK] Cámara 0 disponible
+[21:07:40] DEBUG: Primera captura - ret=True, frame shape=(720, 1280, 3)
+[21:07:41] [OK] Video comenzo a mostrarse
+[21:07:41]   [OK] Cámara 1 disponible
+[21:07:42]   [OK] Cámara 2 disponible
+[21:07:42]   [OK] Cámara 3 disponible
+[21:07:43] Cámaras encontradas: ['0', '1', '2', '3']
+[21:07:43] Cámara actual configurada a: 0
+[08:12:33] [OK] Modelo cargado. Clases: [np.str_('adios'), np.str_('agua'), np.str_('de nada'), np.str_('gracias'), np.str_('hola')]
+[08:12:34] Usando cámara: 0
+[08:12:43] [OK] Cámara 0 abierta correctamente
+[08:12:43] [OK] Iniciando captura de video...
+[08:12:43] [OK] update_ui_loop iniciado
+[08:12:43] [DEBUG] capture_video() thread ejecutándose
+[08:12:43] Escaneando cámaras (0-5)...
+[08:12:47] [DEBUG] Cámara configurada, entrando al loop principal
+[08:12:47]   [OK] Cámara 0 disponible
+[08:12:47] DEBUG: Primera captura - ret=True, frame shape=(720, 1280, 3)
+[08:12:47] [OK] Video comenzo a mostrarse
+[08:12:48]   [OK] Cámara 1 disponible
+[08:12:48]   [OK] Cámara 2 disponible
+[08:12:48]   [OK] Cámara 3 disponible
+[08:12:49] Cámaras encontradas: ['0', '1', '2', '3']
+[08:12:49] Cámara actual configurada a: 0
+[08:16:10] [OK] Modelo cargado. Clases: [np.str_('adios'), np.str_('agua'), np.str_('de nada'), np.str_('gracias'), np.str_('hola')]
+[08:16:10] Usando cámara: 0
+[08:16:20] [OK] Cámara 0 abierta correctamente
+[08:16:20] [OK] Iniciando captura de video...
+[08:16:20] [OK] update_ui_loop iniciado
+[08:16:20] [DEBUG] capture_video() thread ejecutándose
+[08:16:20] Escaneando cámaras (0-5)...
+[08:16:23] [DEBUG] Cámara configurada, entrando al loop principal
+[08:16:24]   [OK] Cámara 0 disponible
+[08:16:24] DEBUG: Primera captura - ret=True, frame shape=(720, 1280, 3)
+[08:16:24] [OK] Video comenzo a mostrarse
+[08:16:24]   [OK] Cámara 1 disponible
+[08:16:24]   [OK] Cámara 2 disponible
+[08:16:25]   [OK] Cámara 3 disponible
+[08:16:25] Cámaras encontradas: ['0', '1', '2', '3']
+[08:16:25] Cámara actual configurada a: 0
